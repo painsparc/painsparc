@@ -4,7 +4,7 @@ An independent software studio in Pune, India, founded by Pushkar Wagh. We make 
 
 | Product | What it is | Who it is for | Runs on | Price |
 |---|---|---|---|---|
-| [Peak CRM](peak-crm.md) | A CRM app that shows which leads are going cold, records payments and keeps revenue private from staff | Academies, coaching classes, schools and service businesses in India | iPhone, Android | Free to download. Subscription per organisation, price on request |
+| [Cashtray](cashtray.md) (formerly Peak CRM) | A CRM and business management app: leads, follow-ups, payments, expenses, stock and staff | Any business: shops, manufacturers, agencies, salons, repairs, schools and more | iPhone, Android | Free to download. Subscription per organisation, price on request |
 | [Rally](rally.md) | A training homework app that counts reps through the phone camera and never records video | Sports academies, coaches and players, with drills for field hockey and football | Android | Free to download. Subscription per academy, price on request |
 | [Rings](rings.md) | A keyboard-first launcher that saves a project's apps and windows and brings them back after a restart | People who juggle several projects on a PC | Windows 11 (x64 and ARM64), in beta | ₹4,999 a year, full refund within 7 days |
 
@@ -12,6 +12,8 @@ We also build [custom software](custom-software.md): document processing, workfl
 
 ## Guides
 
+- [How to choose business management software for a small business](guides/how-to-choose-business-management-software.md)
+- [CRM, ERP or accounting software: which does your business need?](guides/crm-erp-or-accounting-software.md)
 - [How to choose a CRM for a coaching class or academy in India](guides/crm-for-coaching-classes-india.md)
 - [How to reopen your apps and windows after a restart in Windows 11](guides/reopen-apps-and-windows-after-restart-windows-11.md)
 - [How to check that players really did their training homework](guides/check-players-did-their-training-homework.md)

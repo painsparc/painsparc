@@ -30,7 +30,7 @@ Then hand the phone to the least technical person on your team and ask them to a
 
 ## About us
 
-We make Peak, a CRM app for academies and service businesses. It covers everything in the list above, and its demo opens without an account. [Read more about Peak CRM](../peak-crm.md).
+We make Cashtray, a CRM and business management app. Coaching classes are one of the many kinds of business it fits. It covers everything in the list above, and its demo opens without an account. [Read more about Cashtray](../cashtray.md).
 
 Original: https://www.thepainsparccompany.com/guides/crm-for-coaching-classes-india
 

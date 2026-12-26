@@ -14,10 +14,6 @@ Custom software for businesses: document and data processing, workflow automatio
 
 It depends on the scope, so we do not list a price. After a 20-minute call we write down what will be built, the timeline and the price. You decide after that.
 
-### Who does the work?
-
-Pushkar Wagh, the founder, is the named engineer who answers for it. We use AI to do a lot of the work, and a person is responsible for the result.
-
 ### Do we need to know exactly what we want?
 
 No. Tell us which task takes too long or goes wrong too often. The first call is for working out whether software is the right fix.
