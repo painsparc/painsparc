@@ -3,6 +3,7 @@
 A training homework app for sports academies. Coaches set homework, players do it in front of the phone camera, and Rally counts only the reps it sees. Video is never recorded.
 
 - Page: https://www.thepainsparccompany.com/rally
+- iPhone: https://apps.apple.com/in/app/rally-training-and-analytics/id6838392888
 - Android: https://play.google.com/store/apps/details?id=com.painsparcs.rally
 
 ## Questions
@@ -25,7 +26,7 @@ No. The camera counts reps on the player's own phone. Only the number, the time 
 
 ### Is Rally on iPhone?
 
-Not on the App Store yet. The Android app is on Google Play.
+Yes. Rally is on the App Store for iPhone and on Google Play for Android.
 
 ## Common worries
 
