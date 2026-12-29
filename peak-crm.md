@@ -1,6 +1,6 @@
-# Peak CRM is now Cashtray
+# Peak CRM is now Cashtray CRM
 
-Same app, new name. See [Cashtray](cashtray.md).
+Same app, new name. See [Cashtray CRM](cashtray.md).
 
 ---
 

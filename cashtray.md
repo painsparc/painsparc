@@ -1,12 +1,10 @@
-# Cashtray
+# Cashtray CRM
 
-Cashtray is a CRM and business management app for any kind of business. Track leads, follow-ups, payments, expenses, stock and staff in one place. iPhone and Android.
-
-The app stores may still show its old name, Peak CRM. It is the same app.
+Cashtray CRM is a business management app for any kind of business. Track leads, follow-ups, payments, expenses, stock and staff in one place. iPhone and Android.
 
 - Page: https://www.thepainsparccompany.com/cashtray
 - Android: https://play.google.com/store/apps/details?id=com.painsparc.crm
-- iPhone: https://apps.apple.com/in/app/peak-crm/id6840512599
+- iPhone: https://apps.apple.com/in/app/cashtray-crm/id6840512599
 - AI assistant connection: Available on Android and the web version. The iPhone app does not have it yet.
 
 ## How different businesses set it up
@@ -32,7 +30,7 @@ Any business that deals with customers: shops, dealers, manufacturers, agencies,
 
 ### Is Cashtray the same as Peak CRM?
 
-Yes. Peak CRM was renamed Cashtray in December 2026. It is the same app with a new name and logo, and your data stays where it is. The app stores may show the old name until their listings are updated.
+Yes. Peak CRM was renamed Cashtray in December 2026. It is the same app with a new name and logo, and your data stays where it is.
 
 ### What can I manage with Cashtray?
 
@@ -40,7 +38,7 @@ Leads and clients, follow-ups, to-dos, payments, expenses, funds, stock, visitor
 
 ### How much does Cashtray cost?
 
-The app is free to download. Using it for your organisation is a subscription, and we confirm the price in writing before you commit to anything. Email us with your team size and number of branches for a quote.
+The app is free to download. Using it for your organisation is a subscription priced on your usage, so there is no single price for everyone. Tell us about your business and we confirm the price in writing before you commit to anything.
 
 ### Can I try Cashtray before talking to you?
 
