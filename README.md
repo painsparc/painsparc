@@ -15,8 +15,12 @@ We also build [custom software](custom-software.md): document processing, workfl
 - [How to choose business management software for a small business](guides/how-to-choose-business-management-software.md)
 - [CRM, ERP or accounting software: which does your business need?](guides/crm-erp-or-accounting-software.md)
 - [How to choose a CRM for a coaching class or academy in India](guides/crm-for-coaching-classes-india.md)
+- [Cashtray CRM or Bigin by Zoho: which suits a small business?](guides/cashtray-crm-vs-bigin.md)
 - [How to reopen your apps and windows after a restart in Windows 11](guides/reopen-apps-and-windows-after-restart-windows-11.md)
+- [Rings or PowerToys Workspaces: which should you use on Windows 11?](guides/rings-vs-powertoys-workspaces.md)
 - [How to check that players really did their training homework](guides/check-players-did-their-training-homework.md)
+- [Field hockey drills players can do at home](guides/field-hockey-drills-at-home.md)
+- [Football drills players can do at home, and how coaches can check them](guides/football-drills-at-home.md)
 - [Custom software or an off-the-shelf tool: how to decide](guides/custom-software-or-off-the-shelf.md)
 
 ## Contact

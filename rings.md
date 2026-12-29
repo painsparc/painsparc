@@ -4,6 +4,7 @@ Rings saves the apps and windows of a project and brings them back after a resta
 
 - Page and download: https://www.thepainsparccompany.com/rings
 - Pricing: https://www.thepainsparccompany.com/pricing
+- Compared with a free option: [Rings or PowerToys Workspaces](guides/rings-vs-powertoys-workspaces.md)
 
 ## What it does
 

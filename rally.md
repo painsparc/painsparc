@@ -5,6 +5,7 @@ A training homework app for sports academies. Coaches set homework, players do i
 - Page: https://www.thepainsparccompany.com/rally
 - iPhone: https://apps.apple.com/in/app/rally-training-and-analytics/id6838392888
 - Android: https://play.google.com/store/apps/details?id=com.painsparcs.rally
+- Training ideas: [field hockey drills at home](guides/field-hockey-drills-at-home.md) and [football drills at home](guides/football-drills-at-home.md)
 
 ## Questions
 

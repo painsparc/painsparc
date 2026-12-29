@@ -3,19 +3,20 @@
 Cashtray CRM is a business management app for any kind of business. Track leads, follow-ups, payments, expenses, stock and staff in one place. iPhone and Android.
 
 - Page: https://www.thepainsparccompany.com/cashtray
+- Compared with Bigin by Zoho: [Cashtray CRM or Bigin](guides/cashtray-crm-vs-bigin.md)
 - Android: https://play.google.com/store/apps/details?id=com.painsparc.crm
 - iPhone: https://apps.apple.com/in/app/cashtray-crm/id6840512599
 - AI assistant connection: Available on Android and the web version. The iPhone app does not have it yet.
 
 ## How different businesses set it up
 
-- **Shops and dealers:** Enquiry → Visited → Quote given → Sold. Keep products, stock and sales beside your customers. See which quotes nobody has followed up.
-- **Manufacturers and wholesalers:** Enquiry → Sample sent → Quote sent → Order won. Record why each lost order was lost. Track what every branch spends.
-- **Agencies and consultants:** Lead → First call → Proposal → Signed. Get reminded when a client's monthly fee is due. Share to-dos with one person or the whole team.
-- **Property and interiors:** Enquiry → Site visit → Offer → Closed. Know which buyers have gone quiet. Keep notes from every visit on the client's card.
-- **Salons, gyms and studios:** Enquiry → Visit booked → Visited → Member. Let walk-ins register with a QR code. Send feedback requests on WhatsApp.
-- **Repairs and home services:** Request → Visit → Estimate → Job done. Give each job to a person, with a reminder. Record cash and UPI payments on the spot.
-- **Schools and coaching:** Enquiry → Trial class → Fees discussed → Admitted. Get reminded when fees are due. See every branch's enquiries in one place.
+- **[Shops and dealers](https://www.thepainsparccompany.com/cashtray/shops-and-dealers):** Enquiry → Visited → Quote given → Sold. Keep products, stock and sales beside your customers. See which quotes nobody has followed up.
+- **[Manufacturers and wholesalers](https://www.thepainsparccompany.com/cashtray/manufacturers-and-wholesalers):** Enquiry → Sample sent → Quote sent → Order won. Record why each lost order was lost. Track what every branch spends.
+- **[Agencies and consultants](https://www.thepainsparccompany.com/cashtray/agencies-and-consultants):** Lead → First call → Proposal → Signed. Get reminded when a client's monthly fee is due. Share to-dos with one person or the whole team.
+- **[Property and interiors](https://www.thepainsparccompany.com/cashtray/property-and-interiors):** Enquiry → Site visit → Offer → Closed. Know which buyers have gone quiet. Keep notes from every visit on the client's card.
+- **[Salons, gyms and studios](https://www.thepainsparccompany.com/cashtray/salons-gyms-and-studios):** Enquiry → Visit booked → Visited → Member. Let walk-ins register with a QR code. Send feedback requests on WhatsApp.
+- **[Repairs and home services](https://www.thepainsparccompany.com/cashtray/repairs-and-home-services):** Request → Visit → Estimate → Job done. Give each job to a person, with a reminder. Record cash and UPI payments on the spot.
+- **[Schools and coaching](https://www.thepainsparccompany.com/cashtray/schools-and-coaching-classes):** Enquiry → Trial class → Fees discussed → Admitted. Get reminded when fees are due. See every branch's enquiries in one place.
 - **Something else:** Your first stage → Your next stage → Won or lost. Name your own stages. They can split and loop back. Run a separate pipeline for each thing you sell.
 
 ## Questions
