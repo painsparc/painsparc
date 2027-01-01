@@ -14,14 +14,13 @@ Start with PowerToys Workspaces. It is free, made by Microsoft, and opens a set 
 - A session keeps folders and files along with the apps and their window positions.
 - Press Win and type to find apps, files, folders and commands.
 - Hold Alt+Tab and type a few letters to jump to a window.
-- Describe a chore in plain words. Rings shows its plan and waits for your approval. This needs your own AI key, or a model on your PC.
+- Describe a chore in plain words. Rings asks before it changes a file or runs a command. This needs your own AI key, or a model on your PC.
 
 ## Reasons not to choose Rings
 
-- It costs ₹4,999 a year. PowerToys costs nothing.
-- It is in beta, and a new account may need an invite.
-- It is not code-signed yet, so Windows shows a warning when you install it.
-- It runs on Windows 11 only, and not while Smart App Control is on.
+- It costs ₹4,999 for one year after 14 free days. PowerToys costs nothing.
+- It is in beta, so there may be bugs.
+- It runs on Windows 11 only.
 
 ## A simple way to choose
 

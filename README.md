@@ -6,7 +6,7 @@ An independent software studio in Pune, India, founded by Pushkar Wagh. We make 
 |---|---|---|---|---|
 | [Cashtray CRM](cashtray.md) (formerly Peak CRM) | A CRM and business management app: leads, follow-ups, payments, expenses, stock and staff | Any business: shops, manufacturers, agencies, salons, repairs, schools and more | iPhone, Android | Free to download. Subscription priced on your usage |
 | [Rally](rally.md) | A training homework app that counts reps through the phone camera and never records video | Sports academies, coaches and players, with drills for field hockey and football | iPhone, Android | Free to download. Subscription per academy, price on request |
-| [Rings](rings.md) | A keyboard-first launcher that saves a project's apps and windows and brings them back after a restart | People who juggle several projects on a PC | Windows 11 (x64 and ARM64), in beta | ₹4,999 a year, full refund within 7 days |
+| [Rings](rings.md) | A keyboard-first launcher that saves a project's apps and windows and brings them back after a restart | People who juggle several projects on a PC | Windows 11, in beta, from the Microsoft Store | Free for 14 days, then ₹4,999 for one year. Full refund within 7 days |
 
 We also build [custom software](custom-software.md): document processing, workflow automation, internal tools, and mobile and web apps.
 

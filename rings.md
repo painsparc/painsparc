@@ -1,8 +1,9 @@
 # Rings for Windows 11
 
-Rings saves the apps and windows of a project and brings them back after a restart. Keyboard-first search and Alt+Tab for Windows 11. Beta, ₹4,999 a year.
+Rings saves the apps and windows of a project and brings them back after a restart. Keyboard-first search and Alt+Tab for Windows 11. Beta. Free for 14 days, then ₹4,999 for one year.
 
-- Page and download: https://www.thepainsparccompany.com/rings
+- Get it from the Microsoft Store (listed as Rings Shell): https://apps.microsoft.com/detail/9NS0XCHZGD09
+- About Rings: https://www.thepainsparccompany.com/rings
 - Pricing: https://www.thepainsparccompany.com/pricing
 - Compared with a free option: [Rings or PowerToys Workspaces](guides/rings-vs-powertoys-workspaces.md)
 
@@ -11,7 +12,7 @@ Rings saves the apps and windows of a project and brings them back after a resta
 - **Save a project and bring it back.** A session remembers your open apps, folders, files and where each window sat. Open it again after a restart and they return to their places.
 - **Search from anywhere.** Press Win and type. Rings finds apps, files, folders and commands, forgives typos and ranks what you use most.
 - **Jump between windows.** Alt+Tab shows live previews. Keep holding Alt and type a few letters to go straight to a window.
-- **Hand off a chore.** Describe it in plain words, such as “tidy my Downloads”. Rings shows you the plan and runs nothing until you press Y. You need your own AI key, or a model running on your PC.
+- **Hand off a chore.** Describe it in plain words, such as “tidy my Downloads”. Rings asks you before it changes a file or runs a command. You need your own AI key, or a model running on your PC.
 
 ## Questions
 
@@ -21,15 +22,15 @@ Rings is a keyboard-first launcher and workspace app for Windows 11. It saves th
 
 ### How much does Rings cost?
 
-₹4,999 a year during the beta. It renews each year until you cancel. The download is free, and the subscription is for using it on up to 3 PCs.
+Rings is free to try for 14 days. After that it costs ₹4,999 for one year, on up to 3 PCs. It is one payment and does not renew by itself. You get a full refund if you ask within 7 days of paying.
 
-### Do I need an invite?
+### Do I need an account?
 
-New accounts can need an invite code during the beta. If you do not have one, sign in anyway: you join the waitlist, and your account is made when you sign in again after we approve you.
+Not to try it: every feature is free for 14 days without an account. To pay for a year, you sign in with GitHub.
 
 ### Which PCs does Rings run on?
 
-Windows 11, on Intel, AMD and ARM (Snapdragon) PCs. It cannot run while Smart App Control is on.
+Windows 11, on Intel and AMD PCs (x64).
 
 ### Do I need an AI subscription?
 
@@ -47,11 +48,11 @@ Ask within 7 days of any payment and we refund all of it. You do not have to giv
 
 ### “It will mess up Windows.”
 
-Windows stays as it is. Rings takes over the Win, Alt+Tab and Win+Tab keys, and you can turn each one off in Settings. Close Rings and the keys go back to normal.
+Windows stays as it is. Rings can use the Win, Alt+Tab and Win+Tab keys, and you can turn each one off in Settings. Close Rings and the keys go back to normal.
 
 ### “Is it safe to install?”
 
-Windows will warn you, because this beta is not code-signed yet. The checksum on the download page lets you confirm that your file is the one we published.
+Rings is on the Microsoft Store, where Microsoft checks and signs apps before they are published. Rings needs wide access to your PC to open apps, find files and switch windows. The [Rings privacy page](https://rings-license.thepainsparccompany.workers.dev/privacy) explains what it uses.
 
 ### “It will take ages to learn.”
 
@@ -59,11 +60,11 @@ Start with one key: press Win and type. A short tour runs the first time you ope
 
 ### “Is it reading my files?”
 
-Your files, search index and settings stay on your PC. If you use the AI features, your request goes to the AI provider you picked, along with any files it reads for that request.
+Your files stay on your PC, unless you ask the AI to work on them. Then your request, and the files it reads for it, go to the AI provider you chose. Rings shows no ads.
 
 ### “What if I stop paying?”
 
-Nothing on your PC is deleted. Cancel any time, and Rings works until the end of the year you paid for.
+Nothing on your PC is deleted. There is nothing to cancel: when your year ends, Rings locks until you choose to pay for another year.
 
 ---
 
